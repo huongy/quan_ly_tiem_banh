@@ -1,0 +1,140 @@
+@media (max-width:899px) {
+    .danh_gia_sp {
+        width: 100%;
+        position: relative;
+        padding: 150px 0 150px 0;
+        background-image: url(../img/background_danhgia.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        
+    }
+
+    .title_rv {
+        position: absolute;
+        color: #fff;
+        font-family: "Playball", cursive;
+        font-size: 30px;
+        margin-top: -17%;
+        margin-left: 30%;
+
+    }
+
+    .img_danh_gia {
+        margin-top: -15px;
+        margin-left: 37%;
+    }
+
+    .danh_gia {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 22%;
+        margin-top: 20px;
+    }
+
+    #danh_gia {
+        position: relative;
+        padding: 70px;
+        background: rgba(255, 255, 255, 0.75);
+        opacity: 0.5;
+        color: #000;
+        margin-left: -140px;
+    }
+
+    #danh_gia:before {
+        content: "";
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        bottom: 20px;
+        left: 20px;
+        border: 1px solid#cd9b32;
+    }
+
+    #danh_gia h2 {
+        text-align: center;
+        margin-top: -15px;
+    }
+
+    .rating {
+        text-align: center;
+        color: #cd9b32;
+    }
+
+    .comment {
+        margin-top: 15px;
+        font-size: 20px;
+        text-align: center;
+    }
+}
+@media (min-width:999px) {
+    .danh_gia_sp {
+        margin-top: 30px;       width: 100%;
+        position: relative;
+        padding: 150px 0 150px 0;
+        background-image: url(../img/background_danhgia.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+     
+    }
+
+    .title_rv {
+        position: absolute;
+        color: #fff;
+        font-family: "Playball", cursive;
+        font-size: 30px;
+        margin-top: -7%;
+        margin-left: 40%;
+
+    }
+
+    .img_danh_gia {
+        margin-top: -25px;
+        margin-left: 43%;
+    }
+
+    .danh_gia {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 22%;
+        margin-top: 20px;
+    }
+
+    #danh_gia {
+        position: relative;
+        padding: 70px;
+        background: rgba(255, 255, 255, 0.75);
+        opacity: 0.5;
+        color: #000;
+        margin-left: 65px;
+    }
+
+    #danh_gia:before {
+        content: "";
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        bottom: 20px;
+        left: 20px;
+        border: 1px solid#cd9b32;
+    }
+
+    #danh_gia h2 {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .rating {
+        text-align: center;
+        color: #cd9b32;
+    }
+
+    .comment {
+        margin-top: 15px;
+        font-size: 20px;
+        text-align: center;
+    }
+}

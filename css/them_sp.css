@@ -1,0 +1,98 @@
+.container{
+    /* width: 300px; */
+    margin-top: 50px;
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 20px;
+    border: 1px solid orange;
+    border-radius: 5px;
+    border-top: 5px solid #f1b05b;
+    font-size: 18px;
+}
+.tintuc {
+    color: rgb(218, 165, 68);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -20px;
+
+}
+.icon_tintuc {
+    margin-left: 150px;
+    font-size: 20px;
+    padding-top: 15px;
+}
+.icon:hover {
+    color: red;
+}
+.phu_de1 {
+    font-size: small;
+    color: rgb(122, 122, 123);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    margin-bottom: 15px;
+}
+
+.input-group .input-group-text {
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    padding: 10px; /* Tùy chỉnh padding nếu cần */
+    min-width: 150px; /* Đảm bảo độ rộng tối thiểu */
+}
+
+.input-group .form-control {
+    flex: 1;
+    font-size: 18px; /* Thay đổi cỡ chữ nếu cần */
+    padding: 10px;
+}
+
+textarea.form-control {
+    height: 100px; /* Tùy chỉnh chiều cao của textarea */
+}
+
+/* .input-group {
+    width: 100%;
+    margin: 20px 420px;
+    margin-left: 20%;
+    margin-right: 30%;
+} */
+/* .input-group input  {
+    height : 8%;
+    width :50%;
+}
+.input-group textarea {
+    width: 50%;
+    height: 10%;
+} */
+
+#hen_kham{
+    color: rgb(229, 153, 11);
+    margin-left: 25%;
+    font-size: 20px;
+}
+
+.input-group-text {
+    border: 1px solid rgb(224, 130, 16);
+    background-color: rgb(235, 192, 118);
+    font-weight: bold;
+    height: 20px ;
+    width: 20px;
+}
+
+.submit {
+    background-color: rgb(239, 243, 243);
+    border: 1px solid rgb(219, 132, 19);
+    border-bottom: 2px solid rgb(219, 132, 19);
+    border-right: 2px solid rgb(219, 132, 19);
+    color: rgb(250, 179, 38);
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 5px;
+    padding: 10px 30px;
+}

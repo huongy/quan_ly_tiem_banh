@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/pro_detail.css">
+    <link rel="stylesheet" href="../css/gio_hang.css">
+    <title>Giỏ hàng</title>
+</head>
+<style>
+    
+    .xoa_sp{
+        margin-left: -23.5%;
+        margin-top: 9%;
+        color: red;
+        font-weight: bold;
+    }
+</style>
+
+<body>
+    <div class="cart">
+        <div id="cart_inf">
+            <div class="cart_cnt1">Thông tin sản phẩm</div>
+
+            <div class="cart_cnt">
+                <div class="cart-left">
+                    Đơn giá
+                </div>
+                <div class="cart-left">
+                    Số lượng</div>
+                <div class="cart-left">
+                    Thành tiền</div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="cart_inf2">
+        <div id="cart_img_name">
+            <div id="cart_img">
+                <img src="../img/banh 1_2.jpg" width="100px" alt="">
+            </div>
+            <div id="cart_name">
+                Bánh Mì Nướng Phô Mai
+            </div>
+            
+        </div>
+        <div class="xoa_sp" id="xoa_sp">XÓA</div>
+    </div>
+    
+   
+    <div class="tong_tien">
+        <b>Tổng tiền: </b>
+    </div>
+
+    <form action="">
+        <div class="pay">
+            <input class="thanh_toan" id="thanh_toan" name="submit" type="submit" value="Thanh toán">
+        </div>
+    </form>
+ 
+</body>
+<!-- Số lượng -->
+<script>
+    let amountElement = document.getElementById('amount')
+    let amount = amountElement.value
+    let render = (amount) => {
+        amountElement.value = amount
+    }
+    // Xử lý Plus(handlePlus)
+    let handlePlus = () => {
+        amount++
+        render(amount) // cap nhat lai giao dien ben ngoai
+    }
+
+    // Xử lý Minus(handleMinus)
+    let handleMinus = () => {
+        if (amount > 1)
+            amount--
+        render(amount) // cap nhat lai giao dien ben ngoai
+    }
+
+    amountElement.addEventListener('input', () => {
+        amount = amountElement.value
+        amount = parseInt(amount) //chuyen text thanh so nguyen
+        amount = (isNaN(amount) || amount == 0) ? 1 : amount // khi nhap chu or 0 thi se chuyen thanh 1
+        render(amount)
+    }) //Skien khi ho nhap so luong
+</script>
+
+
+</html>

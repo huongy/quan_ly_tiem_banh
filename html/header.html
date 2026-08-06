@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.4.2/css/all.css">
+    <title>Document</title>
+    <style>
+        header {
+            width: 100%;
+            min-height: 45%;
+            position: relative;
+            background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.3)), url(../img/breadcrumb.jpg);
+        }
+
+        /* nav {
+    position: fixed;
+    top: 35;
+    left: 50;
+    background: rgba(0, 0, 0, 0.7);
+    opacity: 0.9;
+    height: 50px;
+
+} */
+
+        .nav {
+            min-height: 42px;
+            display: flex;
+            font-size: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+        }
+
+        @media (max-width:799px) {
+            .nav__img {
+                display: none
+            }
+        }
+
+        .nav__list {
+            padding-left: 0;
+            margin: auto -16px;
+        }
+
+
+        .nav__list+.nav__list {
+            margin-left: 25px;
+        }
+
+        .nav__item {
+            list-style: none;
+            margin: 0 12px;
+            display: inline-block;
+        }
+
+
+        .nav__list ul.item--c2 {
+            position: absolute;
+            list-style: none;
+            border: 1px solid #fff;
+            border-radius: 5px;
+            width: 55%;
+            height: 70%;
+            margin-top: 10px;
+            margin-left: -16%;
+            padding: 0px;
+            justify-content: space-evenly;
+            background-color: #fff;
+            box-shadow: 0 5px 8px rgba(0, 0, 0, 0.08);
+            display: none;
+            padding: 0;
+        }
+
+        .nav__list ul.item--c2 li a {
+            color: #333;
+
+        }
+
+        .nav__list li:hover ul.item--c2 {
+            display: flex;
+            color: #cd9b32;
+            /* khi nhay chuot thanh menu hien ra*/
+        }
+
+        .nav__list ul.item--c2 a {
+            padding: 20px 10px;
+            transition: .3s ease;
+        }
+
+        .item--c2 li {
+            margin-top: 10px;
+        }
+
+        #item--c2-center {
+            color: #cd9b32;
+            /* margin-top: -10px; */
+        }
+
+        #item--c2-center:hover {
+            color: lightblue;
+        }
+
+        .nav__list li ul.item--c2 a:hover {
+            color: #cd9b32;
+        }
+
+        .nav__list ul.item-c2 {
+            position: absolute;
+            list-style: none;
+            border: 1px solid #fff;
+            border-radius: 5px;
+            width: 20%;
+            height: auto;
+            margin-top: 10px;
+            margin-left: -4%;
+            padding: 0px;
+            background-color: #fff;
+            display: none;
+            padding: 0;
+        }
+
+        .nav__list ul.item-c2 li a {
+            color: #333;
+
+        }
+
+        .nav__list li:hover ul.item-c2 {
+            display: flex;
+            color: #cd9b32;
+            /* khi nhay chuot thanh menu hien ra*/
+        }
+
+        .nav__list ul.item-c2 a {
+            padding: 20px 10px;
+        }
+
+        .item-c2 li {
+            margin-top: 10px;
+        }
+
+        .nav__list li ul.item-c2 a:hover {
+            color: #cd9b32;
+        }
+
+        .nav__list li a:hover {
+            color: #cd9b32;
+        }
+
+        .nav__list li a {
+            text-decoration: none;
+            color: #fff;
+            transition: .3s ease;
+        }
+
+
+        .allpro h2 {
+            text-align: center;
+            margin-top: 5%;
+            font-size: 50px;
+            font-weight: 1500;
+            color: #cd9b32;
+            font-family: "Playball", cursive;
+            font-style: normal;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <nav>
+                <div class="nav">
+                    <div class="nav__img">
+                        <img src="../img/logo2.png" width="30%" alt="">
+                    </div>
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="">Trang chủ</a></li>
+                        <li class="nav__item"><a href="">Giới thiệu</a></li>
+                        <li class="nav__item"><a href="">Sản phẩm</a>
+                            <ul class="item--c2">
+                                <div>
+                                    <li><a id="item--c2-center" href="">Bánh kem</a></li>
+                                    <li><a href="">Bánh sinh nhật</a></li>
+                                    <li><a href="">Bánh sự kiện</a></li>
+                                    <li><a href="">Bánh cho trẻ em</a></li>
+                                </div>
+                                <div>
+
+                                    <li><a id="item--c2-center" href="">Bánh mì</a></li>
+                                    <li><a href="">Bánh mì kẹp</a></li>
+                                    <li><a href="">Bánh cán lớp</a></li>
+                                    <li><a href="">Bánh gối</a></li>
+                                    <li><a href="">Bánh mì ngọt</a></li>
+
+                                </div>
+                                <div>
+                                    <li><a id="item--c2-center" href="">Bánh ngọt</a></li>
+                                    <li><a href="">Bánh bông lan</a></li>
+                                    <li><a href="">Bánh Chiffon</a></li>
+                                    <li><a href="">Bánh cuộn</a></li>
+                                    <li><a href="">Bánh su kem</a></li>
+
+                                </div>
+                                <div>
+                                    <li><a id="item--c2-center" href="">Bánh tráng miệng</a></li>
+                                    <li><a href="">Bánh miếng</a></li>
+                                    <li><a href="">Bánh mousse</a></li>
+                                    <li><a href="">Tiramisu/ Caramen</a></li>
+                                    <li><a href="">Sữa chua</a></li>
+                                    <li><a href="">Panna cotta & Pudding</a></li>
+
+
+                                </div>
+                            </ul>
+                        </li>
+                        <li class="nav__item"><a href="">Tin tức</a></li>
+                        <li class="nav__item"><a href="">Liên hệ</a></li>
+                        <li class="nav__item"><a href="">Hệ thống cửa hàng</a></li>
+                    </ul>
+
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href=""><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                        <li class="nav__item"><a href=""><i class="fa-solid fa-user"></i></a>
+                            <ul class="item-c2">
+                                <div>
+                                    <li><a href="">Đăng kí</a></li>
+                                    <li><a href="">Đăng nhập</a></li>
+                                </div>
+
+                            </ul>
+                        </li>
+                        <li class="nav__item"><a href=""><i class="fa-solid fa-cart-shopping"></i></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <div class="allpro">
+            <h2> Tất cả sản phẩm </h2>
+        </div>
+    </header>
+</body>
+
+</html>

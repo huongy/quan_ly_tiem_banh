@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .introduce {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .int--img {
+            position: relative;
+            width: 320;
+            height: 400;
+            overflow: hidden;
+            /*khi di chuot vao anh khong bi tran ra ngoai */
+        }
+
+
+        .int--img h3 {
+            position: absolute;
+            text-align: center;
+            padding: 7px 10px;
+            font-weight: 800;
+            font-size: 30px;
+            margin-top: -15px;
+            top: 85%;
+            height: 18.7%;
+            width: 61%;
+            font-family: "Playball", cursive;
+            font-style: normal;
+            background: rgba(225, 225, 225, 0.68);
+        }
+
+        .int--img img {
+            display: block;
+            /* de khi di chuot anh khong bi so le */
+            transition: all 0.9s ease-in-out;
+            /* lam cham qtrinh phong to */
+        }
+
+        .int--img img:hover {
+            transform: scale(1.1);
+            /* khi nháy chuột vào ảnh sẽ zoom lên */
+            opacity: 0.8;
+        }
+
+
+        .int--font-s {
+            position: absolute;
+            top: 93%;
+            left: 40%;
+            font-family: "Playball", cursive;
+            font-style: normal;
+        }
+
+        .int--font-s a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .int--font-s a:hover {
+            color: #cd9b32;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="introduce">
+        <div class="int--img">
+            <img src="../img/banh1_1.jpg" width="45%" height="75%">
+            
+        </div>
+        <div class="int--img">
+            <img src="../img/banh2_1.jpg" width="45%" height="75%" >
+          
+        </div>
+        <div class="int--img">
+            <img  src="../img/banh3_1.jpg" width="45%" height="75%" >
+         
+        </div>
+        <div class="int--img">
+            <img src="../img/banh4_1.jpg" width="45%" height="75%">
+          
+    </div>
+</body>
+
+</html>

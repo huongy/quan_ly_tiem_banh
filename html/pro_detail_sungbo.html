@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DETAIL</title>
+    <link rel="stylesheet" href="../css/pro_detail.css">
+    <link rel="stylesheet" href="../css/all_pro.css">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.4.2/css/all.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Borel&family=Croissant+One&family=Dancing+Script&family=Inconsolata:wght@300;500&family=Lato:wght@300&family=Martian+Mono:wght@300&family=Mooli&family=Pacifico&family=Playball&family=Roboto+Condensed&family=Roboto+Mono:ital@1&family=Roboto:ital@1&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <nav>
+                <div class="nav">
+                    <div class="nav__img">
+                        <img src="" alt="">
+                    </div>
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="">Trang chủ</a></li>
+                        <li class="nav__item"><a href="">Giới thiệu</a></li>
+                        <li class="nav__item"><a href="all_pro1.html">Sản phẩm</a>
+                            <ul class="item--c2">
+                                <div>
+                                    <li><a id="item--c2-center" href="">Bánh kem</a></li>
+                                    <li><a href="">Bánh sinh nhật</a></li>
+                                    <li><a href="">Bánh sự kiện</a></li>
+                                    <li><a href="">Bánh cho trẻ em</a></li>
+                                </div>
+                                <div>
+
+                                    <li><a id="item--c2-center" href="">Bánh mì</a></li>
+                                    <li><a href="">Bánh mì kẹp</a></li>
+                                    <li><a href="">Bánh cán lớp</a></li>
+                                    <li><a href="">Bánh gối</a></li>
+                                    <li><a href="">Bánh mì ngọt</a></li>
+
+                                </div>
+                                <div>
+                                    <li><a id="item--c2-center" href="">Bánh ngọt</a></li>
+                                    <li><a href="">Bánh bông lan</a></li>
+                                    <li><a href="">Bánh Chiffon</a></li>
+                                    <li><a href="">Bánh cuộn</a></li>
+                                    <li><a href="">Bánh su kem</a></li>
+
+                                </div>
+                                <div>
+                                    <li><a id="item--c2-center" href="">Bánh tráng miệng</a></li>
+                                    <li><a href="">Bánh miếng</a></li>
+                                    <li><a href="">Bánh mousse</a></li>
+                                    <li><a href="">Tiramisu/ Caramen</a></li>
+                                    <li><a href="">Sữa chua</a></li>
+                                    <li><a href="">Panna cotta & Pudding</a></li>
+
+
+                                </div>
+                            </ul>
+                        </li>
+                        <li class="nav__item"><a href="">Tin tức</a></li>
+                        <li class="nav__item"><a href="">Liên hệ</a></li>
+                        <li class="nav__item"><a href="">Hệ thống cửa hàng</a></li>
+                    </ul>
+
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href=""><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                        <li class="nav__item"><a href=""><i class="fa-solid fa-user"></i></a>
+                        <ul class="item-c2">
+                            <div>
+                                <li><a href="">Đăng kí</a></li>
+                                <li><a href="">Đăng nhập</a></li>
+                            </div>
+
+                        </ul>
+                    </li>
+                        <li class="nav__item"><a href=""><i class="fa-solid fa-cart-shopping"></i></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <div class="allpro">
+            <h2> Bánh Sừng Bò Mini </h2>
+        </div>
+    </header>
+    <p></p>
+    <section>
+        <div class="container_detail">
+            <div class="img_detail">
+                <img src="/img/banh1_1.jpg" alt="">
+            </div>
+
+            <div class="detail_inf">
+                <div class="banh">Bánh Sừng Bò Mini</div>
+
+                <div id="detail_small">
+                    <div id="type_stt"> Loại: <span>Bánh Khô</span></div>
+                    <div id="type_stt2"> Tình trạng: <span>Còn hàng</span></div>
+                </div>
+
+                <div class="pro--cost_detail">
+                    <span class="cost_detail">36.000đ</span>
+                    <strike>40.000₫ </strike>
+                </div>
+
+                <div id="save">
+                    Tiết kiệm: <span>4.000₫ </span>
+                </div>
+
+                <div id="quantity">
+                    <span>Số lượng</span>
+                    <div id="buy-amount">
+                        <button class="minus-btn" onclick="handleMinus()"><i
+                                class="fa-solid fa-minus icon"></i></button>
+                        <input type="text" name="amount" id="amount" value="1">
+                        <button class="plus-btn" onclick="handlePlus()"><i class="fa-solid fa-plus icon"></i></button>
+                    </div>
+                </div>
+
+
+                <form action="">
+                    <div class="cart_shopping">
+                        <i class="fa-solid fa-cart-shopping icon_cart"></i>
+                        <input class="submit" id="submit" name="submit" type="submit" value="THÊM VÀO GIỎ">
+                    </div>
+                </form>
+
+
+                <div id="promotion">
+                    <div class="promo">
+                        <i class="fa-solid fa-gift icon_gift"></i>
+                        <span>Khuyến mãi đặc biệt !!!</span>
+                    </div>
+                    <div class="content_promo">
+                        <div>
+                            <i class="fa-solid fa-check icon_check"></i><span>Áp dụng Phiếu quà tặng/ Mã giảm giá theo
+                                ngành
+                                hàng.</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check icon_check"></i><span>Giảm giá 10% khi mua từ 5 sản phẩm trở
+                                lên.</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-gift icon_gift"></i><span>Tặng 100.000₫ mua hàng tại website thành
+                                viên Dola
+                                Fashion
+                                Accessories, áp dụng khi mua Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="content_inf">
+                <div class="inf_small">
+                    <div><i class="fa-solid fa-box icon_inf"></i></div>
+                    <div id="cnt_inf">
+                        <div class="text">
+                            <h3>Đổi trả dễ dàng</h3>
+                        </div>
+                        <div class="text_inf">Đổi ngay trong ngày nếu như bánh không đúng yêu cầu
+                        </div>
+                    </div>
+                </div>
+                <div class="inf_small">
+                    <div><i class="fa-solid fa-box icon_inf"></i></div>
+                    <div id="cnt_inf">
+                        <div class="text">
+                            <h3>Miễn phí vận chuyển</h3>
+                        </div>
+                        <div class="text_inf">Áp dụng freeship cho tất cả đơn hàng từ 300 nghìn
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="content_inf">
+                <div class="inf_small">
+                    <div><i class="fa-solid fa-headset icon_inf"></i></div>
+                    <div id="cnt_inf">
+                        <div class="text">
+                            <h3>Hỗ trợ nhanh chóng</h3>
+                        </div>
+                        <div class="text_inf">Gọi Hotline: 19006750 để được chúng tôi hỗ trợ
+
+                        </div>
+                    </div>
+                </div>
+                <div class="inf_small">
+                    <div><i class="fa-solid fa-money-check-dollar icon_inf"></i></div>
+                    <div id="cnt_inf">
+                        <div class="text">
+                            <h3>Thanh toán đa dạng</h3>
+                        </div>
+                        <div class="text_inf">Thanh toán khi nhận hàng, Napas, Visa, Chuyển Khoản
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="allpro">
+            <h3> Mô tả sản phẩm </h3>
+        </div>
+        <div class="describe">
+            Thành phần: Bột mỳ, bơ, đường, sữa tươi, sữa bột, trứng gà, vừng trắng, muối, chất tạo xốp (E500ii), men.
+            <p>Hạn sử dụng: 8 ngày kể từ ngày sản xuất</p>
+        </div>
+
+        <div class="allpro">
+            <h3> Hướng dẫn mua hàng </h3>
+        </div>
+        <div class="manual">
+            Bước 1: Truy cập website và lựa chọn sản phẩm cần mua
+
+            <p>Bước 2: Click và sản phẩm muốn mua, màn hình hiển thị ra pop up với các lựa chọn sau
+
+            <p>Nếu bạn muốn tiếp tục mua hàng: Bấm vào phần tiếp tục mua hàng để lựa chọn thêm sản phẩm vào giỏ hàng
+
+            <p>Nếu bạn muốn xem giỏ hàng để cập nhật sản phẩm: Bấm vào xem giỏ hàng
+
+            <p>Nếu bạn muốn đặt hàng và thanh toán cho sản phẩm này vui lòng bấm vào: Đặt hàng và thanh toán
+
+            <p>Bước 3: Lựa chọn thông tin tài khoản thanh toán
+
+            <p>Nếu bạn đã có tài khoản vui lòng nhập thông tin tên đăng nhập là email và mật khẩu vào mục đã có tài
+                khoản trên hệ thống
+
+            <p>Nếu bạn chưa có tài khoản và muốn đăng ký tài khoản vui lòng điền các thông tin cá nhân để tiếp tục đăng
+                ký tài khoản. Khi có tài khoản bạn sẽ dễ dàng theo dõi được đơn hàng của mình
+
+            <p>Nếu bạn muốn mua hàng mà không cần tài khoản vui lòng nhấp chuột vào mục đặt hàng không cần tài khoản
+
+            <p>Bước 4: Điền các thông tin của bạn để nhận đơn hàng, lựa chọn hình thức thanh toán và vận chuyển cho đơn
+                hàng của mình
+
+            <p>Bước 5: Xem lại thông tin đặt hàng, điền chú thích và gửi đơn hàng
+
+            <p>Sau khi nhận được đơn hàng bạn gửi chúng tôi sẽ liên hệ bằng cách gọi điện lại để xác nhận lại đơn hàng
+                và địa chỉ của bạn.
+
+            <p>Trân trọng cảm ơn.
+        </div>
+        <div class="allpro">
+            <h2 style="color: black;"> Sản phẩm liên quan </h2>
+        </div>
+
+        <div class="img--title">
+            <img src="../img/title.png" alt="">
+        </div>
+        <ul class="products">
+            <li>
+                <div class="product-item">
+                    <div class="product-top">
+                        <a href="">
+                            <img src="/img/banh 4_5.jpg" alt="">
+                        </a>
+                        <h4>-20%</h4>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="">Bánh Gato Socola</a></h3>
+                        <div class="pro--cost">
+                            <span class="cost">40.000đ</span>
+                            <strike>50.000đ</strike>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            </li>
+            <li>
+                <div class="product-item">
+                    <div class="product-top">
+                        <a href="">
+                            <img src="/img/banh 3_6.jpg" alt="">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="">Bánh Cuộn Trà Xanh 110g</a></h3>
+                        <div class="pro--cost">
+                            <span class="cost">35.000đ</span>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="product-item">
+                    <div class="product-top">
+                        <a href="">
+                            <img src="/img/banh 3_3_2.jpg" alt="">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="">Bánh Kem Dreamy</a></h3>
+                        <div class="pro--cost">
+                            <span class="cost">380.000đ</span>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="product-item">
+                    <div class="product-top">
+                        <a href="">
+                            <img src="/img/banh 1_5.webp" alt="">
+                        </a>
+                        <span class="new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3><a href="">Bánh Su Kem Vali</a></h3>
+                        <div class="pro--cost">
+                            <span class="cost">29.000đ</span>
+                        </div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        <div class="footer">
+            <div id="footer">
+                <div class="ft_pay">
+                    <div>logo</div>
+                    <div>Hãy đến với Dola Bakery và hãy để những món bánh tuyệt vời của chúng tôi làm cho cuộc sống bạn
+                        thêm ngọt ngào</div>
+                    <div class="yellow">HÌNH THỨC THANH TOÁN</div>
+                    <div>
+                        <!-- <img src="/img/payment_1.jpg" alt="">
+                    <img src="/img/payment_2.jpg" alt="">
+                    <img src="/img/payment_3.jpg" alt=""> -->
+                    </div>
+                </div>
+
+                <div class="ft_policy">
+                    <div class="yellow">CHÍNH SÁCH</div>
+                    <div class="policy">Chính sách thành viên</div>
+                    <div class="policy">Chính sách thanh toán</div>
+                    <div class="policy">Hướng dẫn mua hàng</div>
+                    <div class="policy">Quà tặng tri ân</div>
+                    <div class="policy">Bảo mật thông tin cá nhân</div>
+                </div>
+
+                <div class="ft_inf">
+                    <div class="yellow">THÔNG TIN CHUNG</div>
+                    <div class="inf"><span id="yellow">Địa chỉ: </span>70 Lữ Gia, Phường 15, Quận 11, TP.HCM</div>
+                    <div class="inf"><span id="yellow">Điện thoại:</span>1900 6750</div>
+                    <div class="inf"><span id="yellow">Email: </span>lyt10273@gmail.com</div>
+                    <div class="yellow">LIÊN KẾT SÀN</div>
+                    <div>
+
+                    </div>
+                </div>
+
+                <div class="ft_sp">
+                    <div class="yellow">HỖ TRỢ</div>
+                    <div class="sp" style="font-weight: bold;">MUA ONLINE (08:00 - 21:00 mỗi ngày)</div>
+                    <div class="yellow">19006750</div>
+                    <div class="sp">Tất cả các ngày trong tuần (Trừ tết Âm Lịch)</div>
+                    <div class="sp" style="font-weight: bold;">GÓP Ý & KHIẾU NẠI (08:30 - 20:30)</div>
+                    <div class="yellow">19006750</div>
+                    <div class="sp">Tất cả các ngày trong tuần (Trừ tết Âm Lịch)</div>
+                    <div class="yellow">MẠNG XÃ HỘI</div>
+                    <div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Số lượng -->
+    <script>
+        let amountElement = document.getElementById('amount')
+        let amount = amountElement.value
+        let render = (amount) => {
+            amountElement.value = amount
+        }
+        // Xử lý Plus(handlePlus)
+        let handlePlus = () => {
+            amount++
+            render(amount) // cap nhat lai giao dien ben ngoai
+        }
+
+        // Xử lý Minus(handleMinus)
+        let handleMinus = () => {
+            if (amount > 1)
+                amount--
+            render(amount) // cap nhat lai giao dien ben ngoai
+        }
+
+        amountElement.addEventListener('input', () => {
+            amount = amountElement.value
+            amount = parseInt(amount) //chuyen text thanh so nguyen
+            amount = (isNaN(amount) || amount == 0) ? 1 : amount // khi nhap chu or 0 thi se chuyen thanh 1
+            render(amount)
+        }) //Skien khi ho nhap so luong
+    </script>
+    
+</body>
+
+</html>

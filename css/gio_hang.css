@@ -1,0 +1,232 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+@media (max-width:899px) {
+    .cart {
+        margin-top: 20px;
+        width: 90%;
+    }
+
+    #cart_inf {
+        display: flex;
+        border: 1px solid #cdcdcd;
+        padding: 5px 5px;
+        font-weight: bold;
+    }
+
+    .cart_cnt {
+        display: flex;
+        margin-left: 30%;
+    }
+
+    .cart-left+.cart-left {
+        margin-left: 50px;
+    }
+
+    #cart_inf2 {
+        display: flex;
+        border: 1px solid #cdcdcd;
+        border-top: none;
+        padding: 5px 5px;
+        width: 90%;
+    }
+
+    #cart_img_name {
+        display: flex;
+
+    }
+
+    #cart_name {
+        margin-top: 40px;
+        margin-left: 10px;
+        font-weight: bold;
+    }
+
+    .cart_left_cnt {
+        display: flex;
+        margin-top: 40px;
+        margin-left: 30px;
+    }
+
+    .buy-amount {
+        display: flex;
+        border: 1px solid #cd9b32;
+        border-radius: 3px;
+        width: 80%;
+        margin-left: 10px;
+    }
+
+    .buy-amount button {
+        width: 25px;
+        height: 20px;
+        outline: none;
+        background: none;
+        border: 1px solid #cd9b32;
+        background-color: #cd9b32;
+        cursor: pointer;
+    }
+
+    .buy-amount button:hover {
+        background-color: #ececec;
+    }
+
+    .buy-amount button:hover i {
+        color: #909090;
+
+    }
+
+    .buy-amount button i {
+        color: #4f4f4f;
+    }
+
+    .buy-amount #amount {
+        width: 30px;
+        text-align: center;
+        border: 1px solid #ececec;
+    }
+
+    .cart_left_cnt {
+        margin-left: 40px;
+    }
+
+    .cart_price{
+        margin-left: 10px;
+    }
+    
+    #cart_left_cnt {
+        margin-left: 50px;
+    }
+
+    .tong_tien{
+        margin-top: 15px;
+        margin-right: 70%;
+        font-size: large;
+    }
+
+   .thanh_toan{
+    margin-left: 400%;
+    height: 30px;
+    width: 120%;
+    color: #fff;
+    background-color: #cd9b32;
+    border:#cd9b32;
+    border-radius: 2px;
+}
+}
+
+@media (min-width:999px) {
+    .cart {
+        margin-top: 20px;
+        width: 45%;
+    }
+
+    #cart_inf {
+        display: flex;
+        border: 1px solid #cdcdcd;
+        padding: 5px 5px;
+        font-weight: bold;
+    }
+
+    .cart_cnt {
+        display: flex;
+        margin-left: 30%;
+    }
+
+    .cart-left+.cart-left {
+        margin-left: 60px;
+    }
+
+    #cart_inf2 {
+        display: flex;
+        border: 1px solid #cdcdcd;
+        border-top: none;
+        padding: 5px 5px;
+        width: 45%;
+       
+    }
+
+    #cart_img_name {
+        display: flex;
+
+    }
+
+    #cart_name {
+        margin-top: 40px;
+        margin-left: 10px;
+        font-weight: bold;
+    }
+
+    .cart_left_cnt {
+        display: flex;
+        margin-top: 40px;
+        margin-left: 30px;
+    }
+
+    .buy-amount {
+        display: flex;
+        border: 1px solid #cd9b32;
+        border-radius: 3px;
+        width: 80%;
+        margin-left: 10px;
+    }
+
+    .buy-amount button {
+        width: 25px;
+        height: 20px;
+        outline: none;
+        background: none;
+        border: 1px solid #cd9b32;
+        background-color: #cd9b32;
+        cursor: pointer;
+    }
+
+    .buy-amount button:hover {
+        background-color: #ececec;
+    }
+
+    .buy-amount button:hover i {
+        color: #909090;
+
+    }
+
+    .buy-amount button i {
+        color: #4f4f4f;
+    }
+
+    .buy-amount #amount {
+        width: 30px;
+        text-align: center;
+        border: 1px solid #ececec;
+    }
+
+    .cart_left_cnt {
+        margin-left: 50px;
+    }
+
+    .cart_price{
+        margin-left: 10px;
+    }
+
+    #cart_left_cnt {
+        margin-left: 60px;
+    }
+
+    .tong_tien{
+        margin-top: 15px;
+        margin-right: 35%;
+    }
+
+    .thanh_toan{
+        margin-left: 400%;
+        height: 30px;
+        width: 120%;
+        color: #fff;
+        background-color: #cd9b32;
+        border:#cd9b32;
+        border-radius: 2px;
+    }
+}

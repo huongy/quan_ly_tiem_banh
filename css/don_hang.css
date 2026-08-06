@@ -1,0 +1,120 @@
+@media screen and (min-width: 700px) {
+
+    .notice {
+        color: red;
+    }
+
+    .datlich {
+        color: #cd9b33;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: 10%;
+    }
+
+    .icon_datlich {
+        margin-left: 150px;
+        font-size: 20px;
+        padding-top: 15px;
+    }
+
+    .icon:hover {
+        color: red;
+    }
+
+
+    .phu_de1 {
+        font-size: small;
+        color: rgb(122, 122, 123);
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .input-group {
+        width: 50%;
+        margin: 20px 430px;
+    }
+
+    #hen_kham {
+        color: #cd9b33;
+        margin-left: 440px;
+    }
+
+    .input-group-text {
+        border: 1px solid #dbaf51;
+        background-color: #dbaf51;
+        font-weight: bold;
+    }
+
+    .form-select {
+        width: 49%;
+        margin: 20px 440px;
+    }
+
+    .submit {
+        background-color: #dbaf51;
+        border: 1px solid #cd9b33;
+        border-bottom: 2px solid #cd9b33;
+        border-right: 2px solid #cd9b33;
+        font-size: 17px;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 5px;
+        padding: 10px 30px;
+    }
+
+}
+
+@media screen and (max-width: 1000px) {
+
+
+    .datlich {
+        color: #cd9b33;
+        text-align: center;
+        margin-left: 100px;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+
+    .phu_de1 {
+        font-size: small;
+        color: rgb(122, 122, 123);
+        text-align: center;
+        margin-left: 100px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .input-group {
+        width: 125%;
+        margin: 20px;
+    }
+
+    .input-group-text {
+        border: 1px solid #dbaf51;
+        background-color: #dbaf51;
+        font-weight: bold;
+    }
+
+    #hen_kham {
+        color: #cd9b33;
+        margin-left: 16px;
+    }
+
+
+    .form-select {
+        width: 124%;
+        margin: 20px;
+    }
+
+    .submit {
+        background-color: #dbaf51;
+        border: 1px solid #cd9b33;
+        border-bottom: 2px solid #cd9b33;
+        border-right: 2px solid #cd9b33;
+        color: #5d4206;
+        font-size: 17px;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 5px;
+        padding: 10px 30px;
+        margin-left: 110px;
+    }
+
+}
